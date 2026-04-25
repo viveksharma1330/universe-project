@@ -1,0 +1,182 @@
+/* Import a modern font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* The dark, realistic classroom background */
+.login-bg {
+  /* Using a high-res Unsplash image of a tech lab to match your screenshot */
+  background: url('https://mituniversity.ac.in/assets_web/images/FES/IT_Building2.jpg') no-repeat center center/cover;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Adding a slight dark overlay to the background so the glass pops */
+.login-bg::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* THE FROSTED GLASS CARD */
+.glass-card {
+  position: relative;
+  background: rgba(40, 40, 40, 0.45); /* Semi-transparent dark gray */
+  backdrop-filter: blur(20px); /* The magic blur effect */
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 40px 50px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.icon-circle {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 12px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glass-card h1 {
+  font-size: 26px;
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.glass-card h3 {
+  font-size: 15px;
+  margin: 6px 0 15px;
+  font-weight: 400;
+  color: #e5e7eb;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #d1d5db;
+  margin-bottom: 30px;
+}
+
+.login-form {
+  width: 100%;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.input-group label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #e5e7eb;
+  font-weight: 500;
+  text-align: left;
+}
+
+/* Input Boxes exactly like the screenshot */
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 0 15px;
+  transition: all 0.3s ease;
+}
+
+.input-wrapper:focus-within {
+  border-color: #8b5cf6;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.glass-input {
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 14px 10px;
+  width: 100%;
+  font-size: 14px;
+  outline: none;
+}
+
+.input-icon {
+  color: #d1d5db;
+  display: flex;
+  align-items: center;
+}
+
+/* The vibrant purple button */
+.sign-in-btn {
+  width: 100%;
+  background: #7c3aed; /* The exact purple from the image */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+.sign-in-btn:hover {
+  background: #6d28d9;
+}
+
+/* Footer Links */
+.card-footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  font-size: 13px;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.footer-link.faded {
+  color: #9ca3af;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+.copyright {
+  margin-top: 40px;
+  font-size: 10px;
+  color: #9ca3af;
+}
+
+.error-message {
+  color: #ff8a8a;
+  font-size: 13px;
+  margin-bottom: 15px;
+  text-align: center;
+}

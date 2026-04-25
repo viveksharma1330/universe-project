@@ -1,0 +1,441 @@
+/* ===== GLOBAL BACKGROUND ===== */
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+
+  background: url('https://mituniversity.ac.in/assets_web/images/FES/IT_Building2.jpg') no-repeat center center/cover;
+}
+
+/* DARK OVERLAY FOR READABILITY */
+
+.dashboard-layout::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.35);
+
+  z-index: 0;
+}
+
+/* MAKE CONTENT ABOVE OVERLAY */
+
+.sidebar,
+.dashboard-main {
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== SIDEBAR ===== */
+
+.sidebar {
+  width: 260px;
+
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(20px);
+
+  border-right: 1px solid rgba(255,255,255,0.15);
+
+  color: white;
+  padding: 28px 20px;
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px 14px;
+  margin-bottom: 10px;
+
+  border-radius: 12px;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.sidebar li:hover,
+.active-menu {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+}
+
+.logout-btn {
+  margin-top: 30px;
+  background: rgba(220,38,38,0.7);
+}
+
+.logout-btn:hover {
+  background: rgba(220,38,38,1);
+}
+
+/* ===== MAIN DASHBOARD ===== */
+
+.dashboard-main {
+  flex: 1;
+  padding: 32px;
+}
+
+/* ===== HEADER ===== */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 28px;
+}
+
+.dashboard-header h1 {
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 700;
+
+  text-shadow: 0 3px 12px rgba(0,0,0,0.6);
+}
+
+.welcome-text {
+  color: #e2e8f0;
+  font-weight: 500;
+
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.notification-bell {
+  font-size: 22px;
+  color: white;
+}
+
+.profile-badge {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 50%;
+
+  background: linear-gradient(135deg,#3b82f6,#6366f1);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  font-weight: bold;
+}
+
+/* ===== STAT CARDS ===== */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+
+  margin-bottom: 30px;
+}
+
+.card {
+  background: rgba(255,255,255,0.18);
+
+  backdrop-filter: blur(20px);
+
+  border-radius: 18px;
+
+  padding: 24px;
+
+  color: #ffffff;
+
+  border: 1px solid rgba(255,255,255,0.3);
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.35);
+
+  font-weight: 600;
+
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+
+  transition: transform 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* ===== TABLE / SECTIONS ===== */
+
+.table-section,
+.section-box {
+
+  background: rgba(0,0,0,0.35);
+
+  backdrop-filter: blur(25px);
+
+  border-radius: 18px;
+
+  padding: 24px;
+
+  border: 1px solid rgba(255,255,255,0.2);
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+
+  margin-bottom: 24px;
+
+  color: white;
+}
+
+.table-section h2,
+.section-box h2 {
+  margin-bottom: 16px;
+  color: #ffffff;
+
+  text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+/* ===== TABLE ===== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  color: #f1f5f9;
+  font-weight: 700;
+}
+
+td {
+  color: #e2e8f0;
+}
+
+th,
+td {
+  padding: 14px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+/* ===== FORMS ===== */
+
+.form-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.form-grid input,
+.form-grid textarea,
+.form-grid select {
+
+  background: rgba(255,255,255,0.2);
+
+  border: 1px solid rgba(255,255,255,0.3);
+
+  border-radius: 10px;
+
+  padding: 12px;
+
+  color: white;
+}
+
+.form-grid input::placeholder,
+.form-grid textarea::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.form-grid button {
+
+  background: linear-gradient(135deg,#2563eb,#6366f1);
+
+  border: none;
+
+  border-radius: 10px;
+
+  padding: 12px;
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.25s;
+}
+
+.form-grid button:hover {
+  transform: scale(1.03);
+}
+
+/* ===== MESSAGE / NOTIFICATION ===== */
+
+.message-item,
+.notification-item {
+
+  background: rgba(255,255,255,0.18);
+
+  padding: 14px;
+
+  border-radius: 12px;
+
+  border: 1px solid rgba(255,255,255,0.25);
+
+  color: white;
+}
+/* ===== FORM INPUT TEXT FIX ===== */
+
+.form-grid select,
+.form-grid textarea,
+.form-grid input {
+
+  color: #ffffff;
+  font-weight: 500;
+
+}
+
+/* Dropdown background */
+
+.form-grid select {
+
+  background: rgba(0,0,0,0.45);
+
+}
+
+/* Dropdown options */
+
+.form-grid select option {
+
+  background: #1e293b;
+  color: #ffffff;
+
+}
+
+/* Textarea */
+
+.form-grid textarea {
+
+  background: rgba(0,0,0,0.45);
+
+}
+
+/* Placeholder text */
+
+.form-grid input::placeholder,
+.form-grid textarea::placeholder {
+
+  color: rgba(255,255,255,0.7);
+
+}
+.chat-container{
+display:flex;
+height:70vh;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(20px);
+border-radius:15px;
+overflow:hidden;
+}
+
+/* LEFT USER LIST */
+
+.chat-users{
+width:260px;
+background:rgba(0,0,0,0.25);
+padding:15px;
+overflow-y:auto;
+}
+
+.chat-user{
+padding:10px;
+margin-bottom:8px;
+background:rgba(255,255,255,0.1);
+border-radius:8px;
+cursor:pointer;
+}
+
+.chat-user:hover{
+background:rgba(255,255,255,0.2);
+}
+
+.chat-user span{
+font-size:12px;
+opacity:0.7;
+}
+
+/* CHAT WINDOW */
+
+.chat-window{
+flex:1;
+display:flex;
+flex-direction:column;
+}
+
+.chat-header{
+padding:15px;
+background:rgba(0,0,0,0.2);
+font-weight:bold;
+}
+
+.chat-messages{
+flex:1;
+padding:20px;
+overflow-y:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+/* MESSAGE BUBBLES */
+
+.msg{
+max-width:300px;
+padding:10px 14px;
+border-radius:12px;
+background:#ffffff20;
+color:white;
+align-self:flex-start;
+}
+
+.msg.mine{
+background:#2563eb;
+align-self:flex-end;
+}
+
+/* INPUT */
+
+.chat-input{
+display:flex;
+padding:12px;
+background:rgba(0,0,0,0.2);
+}
+
+.chat-input input{
+flex:1;
+padding:10px;
+border-radius:8px;
+border:none;
+}
+
+.chat-input button{
+margin-left:10px;
+padding:10px 16px;
+border:none;
+background:#2563eb;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
